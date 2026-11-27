@@ -1,0 +1,15 @@
+{
+  "name": "tps-ttft",
+  "owner": {
+    "name": "4pii4",
+    "url": "https://github.com/4pii4"
+  },
+  "description": "tps-ttft: live TPS/TTFT for Claude Code, measured from the stream",
+  "plugins": [
+    {
+      "name": "tps-ttft",
+      "source": "./",
+      "description": "Live TPS and TTFT per model request, measured from the stream so third-party custom models report correctly"
+    }
+  ]
+}

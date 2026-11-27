@@ -1,0 +1,11 @@
+{
+  "name": "tps-ttft",
+  "version": "0.1.0",
+  "description": "Live TPS and TTFT per model request, measured from the stream so third-party custom models report correctly",
+  "author": { "name": "4pii4", "url": "https://github.com/4pii4" },
+  "homepage": "https://github.com/4pii4/tps-ttft",
+  "repository": "https://github.com/4pii4/tps-ttft",
+  "keywords": ["statusline", "ttft", "tokens-per-second", "speed", "custom-models", "mod"],
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
