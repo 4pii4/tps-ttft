@@ -21,6 +21,11 @@ Claude models and on any third-party custom model:
   the provider reports `output_tokens`, that exact count is used; when it
   reports nothing, an estimate of streamed characters ÷ 4 stands in, marked
   with `~`.
+- **Buffered gateways**: when a gateway buffers the whole response and
+  delivers it in one burst, the chunk-to-chunk span measures the transfer,
+  not the generation. The mod detects this (a span too short to have made
+  the tokens over) and widens the window to the whole request, so TPS stays
+  honest.
 
 ## What you see
 

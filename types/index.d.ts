@@ -17,6 +17,9 @@ export type StepStats = {
   estTokens: number
   /** Total step wall time, ms. */
   totalMs: number
+  /** The whole response arrived buffered in one burst: the generation
+   * window is widened to the whole request (see windowOf). */
+  burst: boolean
   /** true while the step is still streaming. */
   isLive: boolean
 }
@@ -26,6 +29,11 @@ export type Totals = {
   chars: number
   estTokens: number
   outputTokens: number | null
+  /** Effective output tokens across steps: reported usage when the
+   * provider gave it, the estimate when it did not. */
+  tokens: number
+  /** How many steps had no reported usage and stand estimated. */
+  estSteps: number
 }
 
 declare module 'claude-code' {

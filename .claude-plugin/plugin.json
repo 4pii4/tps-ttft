@@ -1,6 +1,6 @@
 {
   "name": "tps-ttft",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Live TPS and TTFT per model request, measured from the stream so third-party custom models report correctly",
   "author": { "name": "4pii4", "url": "https://github.com/4pii4" },
   "homepage": "https://github.com/4pii4/tps-ttft",
